@@ -1,0 +1,9 @@
+matricula = float(input("Ingrese el valor total de la matrícula: "))
+cuota1 = matricula * 0.40 
+cuota2 = matricula * 0.25
+cuota3 = matricula * 0.20
+cuota4 = matricula * 0.15
+print("Valor de la primera Cuota: ", cuota1)
+print("Valor de la segunda Cuota: ", cuota2)
+print("Valor de la tercera Cuota: ", cuota3)
+print("Valor de la cuarta Cuota: ", cuota4)

@@ -1,0 +1,3 @@
+litros = float(input("Ingrese la capacidad del balde en litros: "))
+tiempo = litros * 1.5
+print("Tiempo para llenarse:", tiempo, "horas")

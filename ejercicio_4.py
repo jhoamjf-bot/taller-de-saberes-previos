@@ -1,0 +1,5 @@
+nota1=float(input("digite la nota:"))
+nota2=float(input("digite la nota:"))
+nota3=float(input("digite la nota"))
+notafinal= (nota1*0.2)+(nota2*0.3)+(nota3*0.5)
+print("la nota definitiva es:",notafinal)
